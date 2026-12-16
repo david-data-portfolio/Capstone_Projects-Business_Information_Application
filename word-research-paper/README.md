@@ -8,4 +8,4 @@ This project explores the role of artificial intelligence in business and educat
 
 ## How to View
 
-To review this project, click the Word document file listed in this folder. You can select **Download** or **View Raw** to save a copy and open it using Microsoft Word or a compatible document viewer.
+To review this project, click the Word document file listed in this folder. You can select **Download** or **View raw** to save a copy and open it using Microsoft Word or a compatible document viewer.
