@@ -1,4 +1,4 @@
-# Capstone_Projects-Business_Information_Application
+# Capstone_Projects_Business_Information_Application
 # Capstone Projects
 
 ## About
