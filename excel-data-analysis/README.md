@@ -17,6 +17,6 @@ The workbook uses multiple worksheets to present AI-related data, perform calcul
 
 ## How to View
 
-To review this project, click the Excel workbook file listed in this folder and select **Download**.
+To review this project, click the Excel workbook file listed in this folder and select **Download** or **View raw**.
 
 You can open the downloaded `.xlsx` file using Microsoft Excel or a compatible spreadsheet application.
