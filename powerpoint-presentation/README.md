@@ -17,6 +17,6 @@ The presentation uses organized content and visual elements to communicate infor
 
 ## How to View
 
-To review this project, click the PowerPoint file listed in this folder and select **Download**.
+To review this project, click the PowerPoint file listed in this folder and select **Download** or **View raw** to open it.
 
 You can open the downloaded `.pptx` file using Microsoft PowerPoint or a compatible presentation application.
