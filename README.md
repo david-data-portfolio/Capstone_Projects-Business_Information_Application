@@ -3,7 +3,7 @@
 
 ## About
 
-This repository contains a collection of final projects completed as part of my **Business Information Applications** course at Saint Paul College.
+This repository contains a collection of final projects completed as part of my **Business Information Applications 1** course at Saint Paul College.
 
 Throughout this course, I developed practical skills using Microsoft Office applications to research business topics, organize and analyze data, and communicate information through professional documents and presentations.
 
